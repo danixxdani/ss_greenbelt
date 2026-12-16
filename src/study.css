@@ -1,0 +1,40 @@
+.study { display: grid; gap: 25px; margin: 24px 0; color: #304737; }
+.study-map { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.study-map a { display: block; padding: 8px 12px; border: 1px solid #dbe5d8; border-radius: 7px; background: #fff; color: #36614b; font-size: 12px; }
+.study-map a:hover { background: #edf3eb; }
+.study-section { scroll-margin-top: 12px; }
+.study-section h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: #204b38; font-size: 17px; margin: 0 0 10px; }
+.study-intro { margin-bottom: 10px; color: #53695a; font-size: 13px; }
+.study-section details { border-bottom: 1px solid #dbe5d8; }
+.study-section summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; gap: 8px; cursor: pointer; font-size: 14px; font-weight: 650; }
+.study-section summary::-webkit-details-marker { display: none; }
+.study-section details[open] summary svg { transform: rotate(180deg); }
+.study-section details p, .worked-example li, .applied-task p, .experiment p { font-size: 14px; line-height: 1.8; color: #324b3d; }
+.study-section details p { padding: 0 0 13px; }
+.worked-example, .experiment, .applied-task { border: 1px solid #dbe5d8; padding: 16px; border-radius: 9px; background: #f2f6ef; }
+.worked-example h4 { margin: 0; font-size: 14px; }
+.worked-example ol { margin: 9px 0; padding: 0 0 0 22px; }
+.worked-example li + li { margin-top: 7px; }
+.task-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.study-number, .experiment select { display: block; padding: 8px; width: min(255px, 100%); border: 1px solid #9bb19e; background: white; border-radius: 6px; margin-top: 8px; color: #254d38; }
+.study-choices label, .experiment-checkbox { display: flex; align-items: center; gap: 8px; cursor: pointer; min-height: 38px; }
+.study input { accent-color: #326a50; }
+.study-hint { margin-top: 12px; }
+.study-done { font-weight: 600; display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #2e6045; }
+.experiment > label { display: block; font-size: 13px; margin-bottom: 10px; }
+.experiment > label span { display: flex; justify-content: space-between; }
+.experiment input[type=range] { width: 100%; margin: 7px 0 0; }
+.lab-results { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.lab-results div { min-width: 125px; display: grid; gap: 4px; border-radius: 7px; padding: 9px 13px; color: #244e38; background: #e0edde; }
+.lab-results strong { font-size: 16px; }
+.probability-bar { height: 8px; overflow: hidden; border-radius: 20px; background: #d9e8db; margin-bottom: 10px; }
+.probability-bar i { display: block; height: 100%; background: #43745a; }
+.readiness h2 { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.readiness h2 span, .readiness h3 span { color: #42664f; }
+.readiness p { margin: 10px 0 18px; line-height: 1.7; color: #4b6455; }
+.readiness-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); column-gap: 22px; row-gap: 14px; }
+.readiness-grid h3, .readiness-grid button { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.readiness-grid ul { list-style: none; margin: 5px 0 0; padding: 0; }
+.readiness-grid button { min-height: 36px; text-align: left; width: 100%; padding: 4px 0; border-bottom: 1px solid #e6ebe4; font-size: 12px; }
+.readiness-grid button span { flex-shrink: 0; font-size: 11px; color: #42664f; }
+.readiness-grid button:hover { color: #236346; background: #f3f7f2; }

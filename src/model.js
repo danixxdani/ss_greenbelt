@@ -1,7 +1,7 @@
 import chapters from './content.json' with { type: 'json' };
 export { chapters };
 export const allQuestions = chapters.flatMap(c => c.questions);
-export const freshState = () => ({completed:[],answers:{},attempts:[],notes:{},bookmarks:[],activity:{},target:'',lastChapter:1});
+export const freshState = () => ({completed:[],answers:{},attempts:[],notes:{},bookmarks:[],activity:{},study:{},target:'',lastChapter:1});
 export function loadState(){try{const d=JSON.parse(localStorage.getItem('greenbelt.v1'));return d&&Array.isArray(d.completed)&&typeof d.answers==='object'&&Array.isArray(d.attempts)?{...freshState(),...d}:freshState()}catch{return freshState()}}
 export function shuffled(list){const result=[...list];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result}
 export function grade(questions, responses){return {correct:questions.filter(q=>responses[q.id]===q.answer).length,total:questions.length}}
